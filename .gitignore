@@ -1,0 +1,6 @@
+captures/
+*.zip
+.DS_Store
+app/build/
+app/keystore.jks
+__pycache__/
